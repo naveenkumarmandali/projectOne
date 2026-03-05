@@ -1,1 +1,1 @@
-<body>hello buddy</body>
+<body>hello</body>
